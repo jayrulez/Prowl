@@ -83,6 +83,7 @@
     <Project Path="Samples/Runtime/ParticleShowcase/ParticleShowcase.csproj" />
     <Project Path="Samples/Runtime/PhysicsShowcase/PhysicsShowcase.csproj" />
     <Project Path="Samples/Runtime/RenderingShowcase/RenderingShowcase.csproj" />
+    <Project Path="Samples/Runtime/RenderStressTest/RenderStressTest.csproj" />
     <Project Path="Samples/Runtime/ScriptingShowcase/ScriptingShowcase.csproj" />
     <Project Path="Samples/Runtime/VehicleShowcase/VehicleShowcase.csproj" />
     <Project Path="Samples/Runtime/VRBasics/VRBasics.csproj" />
